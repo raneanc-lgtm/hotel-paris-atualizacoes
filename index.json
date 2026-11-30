@@ -525,6 +525,13 @@
       "file": "pacotes/HotelParis-1.9.91-para-1.9.92.hpupdate",
       "sha256": "33f27bc2476b4e286f0a40c857d2e5d85d81dfc5d289156e4a9bef65df53ca5e",
       "at": "2026-11-30T22:46:38.250Z"
+    },
+    {
+      "from": "1.9.92",
+      "version": "1.9.93",
+      "file": "pacotes/HotelParis-1.9.92-para-1.9.93.hpupdate",
+      "sha256": "047fef04a96d6502b4c5aa26092ac637bde1dfc96cb9684d0f59c1eb940620ce",
+      "at": "2026-11-30T22:53:00.190Z"
     }
   ]
 }
