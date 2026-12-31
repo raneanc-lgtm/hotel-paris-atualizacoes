@@ -959,6 +959,20 @@
       "file": "pacotes/HotelParis-1.9.137-para-1.9.139.hpupdate",
       "sha256": "f0071d799bf32f6afb441dbb0b280b7b905e4c3de414b114153aca2bfea288a4",
       "at": "2026-12-31T07:48:10.788Z"
+    },
+    {
+      "from": "1.9.139",
+      "version": "1.9.140",
+      "file": "pacotes/HotelParis-1.9.139-para-1.9.140.hpupdate",
+      "sha256": "fda1c0d26a168f99e8ad9eb99af37460292f5972c2f833dd56dea4b8042a0e76",
+      "at": "2026-12-31T08:02:13.516Z"
+    },
+    {
+      "from": "1.9.138",
+      "version": "1.9.140",
+      "file": "pacotes/HotelParis-1.9.138-para-1.9.140.hpupdate",
+      "sha256": "721eab92d1725f9f24d4ab608519c21e24f4f0d0025049ca69019abe0ed90232",
+      "at": "2026-12-31T08:02:13.523Z"
     }
   ]
 }
